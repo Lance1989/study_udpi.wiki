@@ -9,3 +9,10 @@ Welcome to the study_udpi wiki!
 - apt-get -y --force-yes install vpp vpp-dev
 - ubuntu 18.04 has no vpp/vpp-dev
 - use source code to compile vpp or vpp-debug
+    - git clone https://gerrit.fd.io/r/vpp
+    - change to vpp 20.01
+    - build vpp(debug) from source code
+    - make install-dep & make install-ext-deps & make build & make pkg-deb
+    - install vpp(debug)
+    - dpkg -i build-root/*.deb
+
