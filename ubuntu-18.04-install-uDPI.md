@@ -27,3 +27,7 @@ Here are some troubleshot that maybe useful!
 - the patch can't be applied to v5.4.2,bu works on v5.3.0
 - so change hyperscan from master to v5.3.0
 
+# 3 failed at make build-package
+## 3.1 failed at Packager.cmake' line 51/52/65
+- because this fork from liu, excute the cmd "git describe" and get nothing
+- so we need to set the $VER as v20.05-rc0-7-gd37b9f1
