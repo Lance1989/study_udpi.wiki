@@ -1,4 +1,5 @@
 Welcome to the study_udpi wiki!
+Here are some troubleshot that maybe useful!
 
 # 1 failed at make install-dep
 ## 1.1 bash stop at script.deb.sh
@@ -18,4 +19,10 @@ Welcome to the study_udpi wiki!
     - uninstall vpp(debug)
     - dpkg -r build-root/*.deb
 
+# 2 failed at make build-install-package-hyperscan
+## 2.1 failed at git apply $(BR)/../0001-build-package-for-hyperscan.patch
+- uDPI depend on hyperscan v5.3.0
+- newest hyperscan, v5.4.2 is so different
+- the patch can't be applied to v5.4.2,bu works on v5.3.0
+- so change hyperscan from master to v5.3.0
 
