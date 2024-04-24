@@ -17,7 +17,8 @@ Here are some troubleshot that maybe useful!
     - install vpp(debug) and run vpp
     - dpkg -i build-root/*.deb
     - uninstall vpp(debug)
-    - dpkg -r build-root/*.deb
+    - dpkg -r vpp-dev vpp-dbg vpp-ext-deps vpp-plugin-core vpp-plugin-dpdk vpp-api-python python3-vpp-api libvppinfra libvppinfra-dev
+    - dpkg --purge vpp
 
 # 2 failed at make build-install-package-hyperscan
 ## 2.1 failed at git apply $(BR)/../0001-build-package-for-hyperscan.patch
