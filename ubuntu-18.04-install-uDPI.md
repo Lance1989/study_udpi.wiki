@@ -13,7 +13,7 @@ Welcome to the study_udpi wiki!
     - change to vpp 20.01
     - build vpp(debug) from source code
     - make install-dep & make install-ext-deps & make build & make pkg-deb
-    - install vpp(debug)
+    - install vpp(debug) and run vpp
     - dpkg -i build-root/*.deb
     - uninstall vpp(debug)
     - dpkg -r build-root/*.deb
