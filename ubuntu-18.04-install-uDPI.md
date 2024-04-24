@@ -15,4 +15,7 @@ Welcome to the study_udpi wiki!
     - make install-dep & make install-ext-deps & make build & make pkg-deb
     - install vpp(debug)
     - dpkg -i build-root/*.deb
+    - uninstall vpp(debug)
+    - dpkg -r build-root/*.deb
+
 
