@@ -31,3 +31,4 @@ Here are some troubleshot that maybe useful!
 ## 3.1 failed at Packager.cmake' line 51/52/65
 - because this fork from liu, excute the cmd "git describe" and get nothing
 - so we need to set the $VER as v20.05-rc0-7-gd37b9f1
+
